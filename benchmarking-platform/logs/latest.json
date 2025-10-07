@@ -1,0 +1,17 @@
+{
+  "device_id": "Adii",
+  "device_type": "Laptop-GPU",
+  "os": "Windows",
+  "compute_device": "cuda",
+  "cpu": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+  "cpu_cores": 16,
+  "cpu_threads": 24,
+  "cpu_freq_mhz": 3400.0,
+  "ram_total_mb": 48928,
+  "timestamp": "2025-05-02T08:38:34.527523",
+  "model": "FFNN",
+  "dataset": "MNIST",
+  "epochs": 2,
+  "batch_size": 64,
+  "train_time_sec": 5.77
+}
